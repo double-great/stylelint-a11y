@@ -60,7 +60,7 @@
     "globals": "^17.13.0",
     "jest": "^30.5.2",
     "jest-light-runner": "^0.8.2",
-    "jest-preset-stylelint": "^9.2.0",
+    "jest-preset-stylelint": "^10.0.0",
     "postcss-scss": "^4.0.9",
     "prettier": "^3.9.9",
     "stylelint": "^17.16.0"
