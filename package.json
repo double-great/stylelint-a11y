@@ -63,7 +63,7 @@
     "jest-preset-stylelint": "^9.2.0",
     "postcss-scss": "^4.0.9",
     "prettier": "^3.9.9",
-    "stylelint": "^17.16.0"
+    "stylelint": "^18.1.0"
   },
   "bugs": {
     "url": "https://github.com/double-great/stylelint-a11y/issues"
