@@ -7,7 +7,7 @@ Stylelint plugin for CSS accessibility rules.
 
 ## Installation and usage
 
-This plugin requires Stylelint 16.7.0 or higher.
+This plugin requires Stylelint 16.7.0 or higher. It is tested against Stylelint 16, 17, and 18.
 
 ```bash
 npm i --save-dev stylelint @double-great/stylelint-a11y
