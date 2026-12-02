@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Stylelint 18 is tested and supported; the plugin code needed no changes
+- The CI compatibility matrix tests Stylelint 16.7.0, 16, 17, and 18 on Node 22, 24, and 26, and the cross-platform matrix adds Node 26
+
 ## [3.8.1] - 2026-10-10
 
 ### Changed
