@@ -14,8 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        node-version: [22.x, 24.x]
-        stylelint-version: ['16.7.0', '16.x', 'latest']
+        node-version: [22.x, 24.x, 26.x]
+        stylelint-version: ['16.7.0', '16.x', '17.x', 'latest']
       fail-fast: false
 
     steps:
@@ -44,7 +44,7 @@ jobs:
     strategy:
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
-        node-version: [22.x, 24.x]
+        node-version: [22.x, 24.x, 26.x]
       fail-fast: false
 
     steps:
