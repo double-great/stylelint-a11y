@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.8.5] - 2027-01-01
+
 ### Changed
 
 - The CI cross-platform matrix tests Ubuntu and Windows; macOS is gone because GitHub's hosted macOS runners were often unavailable and the jobs were cancelled before they started
