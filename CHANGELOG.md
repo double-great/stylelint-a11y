@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Stylelint 18 is tested and supported; the plugin code needed no changes
 - The CI compatibility matrix tests Stylelint 16.7.0, 16, 17, and 18 on Node 22, 24, and 26, and the cross-platform matrix adds Node 26
+- The CI cross-platform matrix tests Ubuntu and Windows; macOS is gone because GitHub's hosted macOS runners were often unavailable and the jobs were cancelled before they started
 
 ## [3.8.1] - 2026-10-10
 
